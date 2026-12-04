@@ -6,6 +6,7 @@ https://www.helenaveenvantoen.nl/ansichtkaartren
 https://www.helenaveenvantoen.nl/anton-van-den-hurk
 https://www.helenaveenvantoen.nl/antwoord-janssens-aan-jvdgriendt
 https://www.helenaveenvantoen.nl/archief
+https://www.helenaveenvantoen.nl/archief-1
 https://www.helenaveenvantoen.nl/beringse-tram
 https://www.helenaveenvantoen.nl/bertrutten
 https://www.helenaveenvantoen.nl/beschieting-peel-origineel-geluid
@@ -45,7 +46,6 @@ https://www.helenaveenvantoen.nl/famanker_kaas
 https://www.helenaveenvantoen.nl/familie-erkelens
 https://www.helenaveenvantoen.nl/familieklerks
 https://www.helenaveenvantoen.nl/film-links
-https://www.helenaveenvantoen.nl/fotos-1
 https://www.helenaveenvantoen.nl/fotos-2
 https://www.helenaveenvantoen.nl/fotos-turfgraven
 https://www.helenaveenvantoen.nl/fotos-verhaal-bosch
@@ -106,14 +106,10 @@ https://www.helenaveenvantoen.nl/new-events
 https://www.helenaveenvantoen.nl/new-page
 https://www.helenaveenvantoen.nl/new-page-1
 https://www.helenaveenvantoen.nl/new-page-2
-https://www.helenaveenvantoen.nl/new-page-3
 https://www.helenaveenvantoen.nl/nieuws
 https://www.helenaveenvantoen.nl/ontstaan-helenaveen
 https://www.helenaveenvantoen.nl/oorlog
 https://www.helenaveenvantoen.nl/oorlogsverslag-bd-van-schelven
-https://www.helenaveenvantoen.nl/page1
-https://www.helenaveenvantoen.nl/page1-1
-https://www.helenaveenvantoen.nl/page1-3
 https://www.helenaveenvantoen.nl/pastoor-timmers
 https://www.helenaveenvantoen.nl/peelraamstelling
 https://www.helenaveenvantoen.nl/pierre-kartner-vader-abraham-overleden
@@ -133,7 +129,6 @@ https://www.helenaveenvantoen.nl/station-helenaveen
 https://www.helenaveenvantoen.nl/steenkool
 https://www.helenaveenvantoen.nl/tabakstelersrs-uit-gelderland
 https://www.helenaveenvantoen.nl/tijdschrift_econ_geographie
-https://www.helenaveenvantoen.nl/turfgraven
 https://www.helenaveenvantoen.nl/turfgraven-2
 https://www.helenaveenvantoen.nl/turfgraven-fotos
 https://www.helenaveenvantoen.nl/turfstrooiselfabriek
