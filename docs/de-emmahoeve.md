@@ -38,7 +38,7 @@ Het eerste werk was hier de waterlossingen recht door het midden der plaatsen aa
 
 Na de aanmaak werden de gronden bemest met kalk, Rotterdamsche straatmest (behalve vier kampen met Brusselsche paardenmest) en kunstmest. De meeste kampen werden de eerste twee jaar met aardappelen bebouwd.
 
-![Een turfschip van de Mij. Helenaveen. Collectie Mij. Helenaveen.](https://images.squarespace-cdn.com/content/v1/5d43f94f93ac690001e770a7/1626031457381-IQ2VZPFXWZCJM8D4626J/15a+eigen+schip+0137378.jpg)
+![Een turfschip van de Mij. Helenaveen. Collectie Mij. Helenaveen.](images/de-emmahoeve/15a_eigen_schip_0137378.jpg)
 
 Een turfschip van de Mij. Helenaveen. Collectie Mij. Helenaveen.
 
