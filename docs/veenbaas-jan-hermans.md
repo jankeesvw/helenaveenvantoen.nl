@@ -396,4 +396,66 @@ Het boven-veld slechten (beide zijden) kan eene koste bedragen van omtrent fl 10
 
 tottaal fl 1218,05 cts
 
+![](images/veenbaas-jan-hermans/p28_de_kosten.jpg)
+
+![](images/veenbaas-jan-hermans/p29_de_kosten.jpg)
+
+[blz. 28-29] [vervolg kosten |19]
+
+De gezamenlijke kosten van het kanaalgraven en de werkzaamheden van den turf kunnen dus ongeveer 1218 fl bedragen. - Van 30 dagen turf (ploegwerk) kunnen omtrent 10500 tonnen drogen turf te recht. – Deze turf verkocht aan 22 cts de ton levert eene som van 2310 gulden op. Men houdt dus van ’t kanaal maken, op eene lengte van 100 ellen, 1092 fl over; wel te verstaan, als de klot niet minder dan 12 klim diep zit.
+
+Nu zullen we gaan zien, hoeveel elk bunder verder van bewerken kosten zal. Nadat het vaarwater voltooid is, kan men nog minst 36 kuilen uit het bunder graven, als 6 kuilen op het hoog.
+
+Deze 6 kuilen kosten van afbonken 15 fl 00 cts
+
+Van graven, telken jaar 2 kuilen 253 f 20 cts
+
+Van waterlossingen 2 f 40 cts
+
+Van drogen, omringen, vuren en inladen 150 f 60 cts
+
+Het vervoer kost ten minste 420 f 00 cts
+
+Hierna kan men nog 30 kuilen graven in het laag,
+
+deze kosten van afbonken en waterlossingen 87 f 00 cts
+
+Van graven, als men ’s jaars 2 kuilen graaft 961 f 00 cts
+
+[blz. 29] Transport 1889 f 20
+
+Van drogen, omringen en vuren 359 f 18
+
+Van inladen en Vervoer 2627 f 40
+
+De gezamenlijke turf, omtrent 53700 turven, moet bij inladen gemiddeld 50 ellen ver worden aan-gebracht, dit kost, naar 1 fl per hand van 1000 turven 59 f 60
+
+Het slichten der 6 kuilen, welke men op het hoog moet graven
+
+kost doorgaans 3 f 00
+
+En het slichten van het beneden veld geheel 9 fl 00
+
+Het bermslooten en grondgribben maken kost 8 fl 00
+
+Hierbij komt nog het turf opmaken; we rekenen.
+
+hoewel zeer blindelings, door elkander 4 kub[ieke] ellen
+
+per dagwerk, men geeft 4, 6, 8, doch meest 5 cts per
+
+kub. el. Het turf opmaken zou dus kunnen kosten 27 f 40
+
+De kosten van ’t bermslooten onderhouden kan wel zijn 3 fl 22
+
+Voor het hoofdwaterlossingen maken en onderhouden
+
+voor gereedschappen en materialen enz. kunnen
+
+wij geene bepaalde kosten opgeven
+
+Totale kosten aan arbeidsloon per bunder 4986 f 00
+
+Als men den turf allemaal aan 22 cts per ton verkoopen kon, zou deze 11814 fl opleveren.
+
 [20260212|HvdL|wordt vervolgd]
