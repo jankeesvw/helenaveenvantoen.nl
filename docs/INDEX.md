@@ -1,11 +1,11 @@
 # Helenaveen van Toen - Markdown Versie
 
-Geconverteerd op: 2026-12-14 03:23:38
+Geconverteerd op: 2026-12-15 03:20:56
 Bron: https://www.helenaveenvantoen.nl
 
 ## Statistieken
 
-- Totaal pagina's: 144
+- Totaal pagina's: 145
 - Conversie mislukt: 0
 
 ## Beschikbare Pagina's
@@ -147,6 +147,7 @@ Bron: https://www.helenaveenvantoen.nl
 - [turfgraven-fotos](turfgraven-fotos.md)
 - [turfstrooiselfabriek](turfstrooiselfabriek.md)
 - [veenbaas-jan-hermans](veenbaas-jan-hermans.md)
+- [veenderij-deurne](veenderij-deurne.md)
 - [verhalen-van-ooggetuigen](verhalen-van-ooggetuigen.md)
 - [verslag-kapitein](verslag-kapitein.md)
 - [wat-zal-er-worden-van-de-peel](wat-zal-er-worden-van-de-peel.md)

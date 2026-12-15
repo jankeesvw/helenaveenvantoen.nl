@@ -24,4 +24,6 @@ Kerk en schoolDe bijzondere levensweg van pastoor TimmersVan rectoraat naar zelf
 
 VerveningJan Hermans vertelt hoe een veenderij te makenFoto’s vervening
 
+foto’s Veenderij der gemeente Deurne
+
 MultimediaAnsichtkaartenGeluidFoto’sFilmKrantenartikelenLinks
