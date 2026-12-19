@@ -12,7 +12,7 @@ Bij aankomst werden we hartelijk ontvangen door het adoptiecomité van de begraa
 
 ![](images/herdenking_bevrijders/Naamloos_7.jpg)
 
-Aanwezig namens de Stichting Adoptiegraven Mierlo: Marnica Schipper, Lt Col Steven Neville (Engeland), Capt Jon Evett (Engeland) Namens Helenaveen: Gerard Veldhuizen, Jan van Woezik, Gratje van der Zwaan Mede organisator Hans van de Laarschot kon door gezondheidsreden helaas niet aanwezig zijn.
+Aanwezig namens de Stichting Adoptiegraven Mierlo:Marnica Schipper, Lt Col Steven Neville (Engeland), Capt Jon Evett (Engeland)Namens Helenaveen: Gerard Veldhuizen, Jan van Woezik, Gratje van der ZwaanMede organisator Hans van de Laarschot kon vanwege gezondheidsredenen helaas niet aanwezig zijn.
 
 ![](images/herdenking_bevrijders/2.jpg)
 
